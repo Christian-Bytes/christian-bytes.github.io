@@ -12,8 +12,7 @@ Southern New Hampshire University
 
 ## Code Review Video
 
-<!-- VIDEO LINK: replace the next line with  **[Watch my code review on YouTube](https://youtu.be/VIDEO_ID)**  once the video is uploaded -->
-**Code review video:** link to be added.
+**[Watch my code review on YouTube](https://youtu.be/f7hFZhwJFL8)**
 
 In the video, I walk through the running dashboard and its source code. I explain what the existing code does, analyze its weaknesses in software design, algorithms, and databases, describe my planned enhancement for each category, and connect each one to the course outcomes. This page is the written version of the same review, updated to show where each enhancement ended up.
 
