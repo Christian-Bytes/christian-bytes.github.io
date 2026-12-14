@@ -1,3 +1,13 @@
-title: Christian Drew
-description: CS 499 Computer Science Capstone ePortfolio
+title: Christian Drew | CS 499 ePortfolio
+description: Computer Science Capstone ePortfolio. Automation and controls technician building secure, well-tested software for industrial systems.
+author: Christian Drew
 theme: minima
+header_pages:
+  - code-review.md
+  - software-design.md
+  - algorithms.md
+  - databases.md
+  - final-code.md
+  - downloads.md
+exclude:
+  - README.md

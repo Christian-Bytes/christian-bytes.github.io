@@ -1,0 +1,35 @@
+﻿Test run: December 13, 2026 5:55 PM (Arizona time)
+Command: python -m unittest -v test_crud
+Python: 3.12.10 pymongo 4.19.0
+MongoDB: local server with authorization enabled, test database aac_test (dropped after the run)
+
+test_cache_expires_by_age (test_crud.CacheInvalidationTests.test_cache_expires_by_age) ... ok
+test_cache_is_reused_when_nothing_changed (test_crud.CacheInvalidationTests.test_cache_is_reused_when_nothing_changed) ... ok
+test_create_invalidates_cache (test_crud.CacheInvalidationTests.test_create_invalidates_cache) ... ok
+test_delete_invalidates_cache (test_crud.CacheInvalidationTests.test_delete_invalidates_cache) ... ok
+test_rejected_write_keeps_cache (test_crud.CacheInvalidationTests.test_rejected_write_keeps_cache) ... ok
+test_update_invalidates_cache (test_crud.CacheInvalidationTests.test_update_invalidates_cache) ... ok
+test_write_through_one_object_invalidates_another (test_crud.CacheInvalidationTests.test_write_through_one_object_invalidates_another) ... ok
+test_invalid_role_is_refused (test_crud.ConstructorTests.test_invalid_role_is_refused) ... ok
+test_missing_login_variables_are_refused (test_crud.ConstructorTests.test_missing_login_variables_are_refused) ... ok
+test_create_rejects_invalid_data (test_crud.DatabaseOperationTests.test_create_rejects_invalid_data) ... ok
+test_create_valid_document (test_crud.DatabaseOperationTests.test_create_valid_document) ... ok
+test_delete_rejects_empty_or_broad_query (test_crud.DatabaseOperationTests.test_delete_rejects_empty_or_broad_query) ... ok
+test_delete_valid_removes_all_copies_of_one_id (test_crud.DatabaseOperationTests.test_delete_valid_removes_all_copies_of_one_id) ... ok
+test_read_only_login_cannot_write (test_crud.DatabaseOperationTests.test_read_only_login_cannot_write) ... ok
+test_read_valid_and_invalid_queries (test_crud.DatabaseOperationTests.test_read_valid_and_invalid_queries) ... ok
+test_update_rejects_broad_or_bad_input (test_crud.DatabaseOperationTests.test_update_rejects_broad_or_bad_input) ... ok
+test_update_valid (test_crud.DatabaseOperationTests.test_update_valid) ... ok
+test_binary_search_agrees_with_linear_search (test_crud.SearchAlgorithmTests.test_binary_search_agrees_with_linear_search) ... ok
+test_binary_search_finds_every_id_in_at_most_14_checks (test_crud.SearchAlgorithmTests.test_binary_search_finds_every_id_in_at_most_14_checks) ... ok
+test_binary_search_missing_id_and_empty_list (test_crud.SearchAlgorithmTests.test_binary_search_missing_id_and_empty_list) ... ok
+test_find_all_matches_returns_duplicates (test_crud.SearchAlgorithmTests.test_find_all_matches_returns_duplicates) ... ok
+test_linear_search_check_counts (test_crud.SearchAlgorithmTests.test_linear_search_check_counts) ... ok
+test_sort_orders_by_animal_id (test_crud.SearchAlgorithmTests.test_sort_orders_by_animal_id) ... ok
+test_sort_skips_records_without_id_and_keeps_input (test_crud.SearchAlgorithmTests.test_sort_skips_records_without_id_and_keeps_input) ... ok
+test_live_collection_count_unchanged (test_crud.ZzLiveDataUnchangedTest.test_live_collection_count_unchanged) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 1.091s
+
+OK
